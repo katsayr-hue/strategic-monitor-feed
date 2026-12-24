@@ -1,1 +1,1 @@
-{"versionCode":9,"versionName":"1.8","downloadUrl":"","releaseNotes":"Добавлены прямое raw-зеркало и CDN-резерв, исправлены миграция каналов и устаревание кэша 304. APK распространяется отдельно.","mandatory":false}
+{"versionCode":10,"versionName":"1.9","downloadUrl":"","releaseNotes":"Добавлена кнопка «Свежие» с прямыми RSS-публикациями без анализа ИИ. Ежедневная аналитика и поток ДИ сохранены. APK распространяется отдельно.","mandatory":false}
